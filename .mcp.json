@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "reddit-mcp-buddy": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "reddit-mcp-buddy"],
+      "env": {
+        "REDDIT_CLIENT_ID": "${REDDIT_CLIENT_ID:-}",
+        "REDDIT_CLIENT_SECRET": "${REDDIT_CLIENT_SECRET:-}",
+        "REDDIT_USERNAME": "${REDDIT_USERNAME:-}",
+        "REDDIT_PASSWORD": "${REDDIT_PASSWORD:-}"
+      }
+    }
+  }
+}
